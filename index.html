@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>uiux 초급 3</title>
+  <style>
+  bady {
+    background-color: #fff;
+  }
+  .topUi {
+    width: 100%;
+    height: 500px;
+    position: fixed;
+    top: 0;
+    z-index: 2;
+    transition: 0.7s;
+  }
+  .topUi.is-scrolled {
+    background-color: #fff;
+    box-shadow: #444 5px 5px 20px;
+    margin-top: 10px;
+    width: 95%;
+    height: 75px;
+    border-radius: 50px;
+    opacity: 0.2;
+  }
+  .topUi.is-scrolled > .imBox > .pdImgA {
+    width: 90px;
+    height: 50px;
+    border-radius: 100px;
+    top: -4px;
+    left: 8px;
+  }
+  .topUi.is-scrolled > .imBox > .saleMark {
+    display: none;
+  }
+  .topUi.is-scrolled > .topTit > h2 {
+    display: none;
+  }
+  .topUi.is-scrolled > .topTit > .price {
+    position: relative;
+    top: -200px;
+    left: 150px;
+    font-size: 38px;
+    color: darkblue;
+  }
+  .topUi.is-scrolled > .topTit > .bts {
+    display: none;
+  }
+  .topUi.is-scrolled > .topTit > hr {
+    display: none;
+  }
+  .imBox {
+    position: absolute;
+    top: 10px;
+  }
+  .pdImgA {
+    position: relative;
+    top: 0;
+    border-radius: 25px;
+    border: 6px solid red;
+    transition: 0.7s;
+  }
+  .saleMark {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: darkblue;
+    color: lightblue;
+    border-radius: 50px;
+    transition: 0.7s;
+  }
+  .topTit {
+    position: relative;
+    top: 200px;
+  }
+  .disc {
+    position: absolute;
+    top: 450px;
+  }
+  .price {
+    position: absolute;
+    top: 45px;
+    font-size: 64px;
+    transition: 0.7s;
+  }
+  .bts {
+    width: 32%;
+    height: 40px;
+    border: 0;
+    border-radius: 50px;
+    transition: 0.7s;
+  }
+  .pCh {
+    background-color: blue;
+    color: lightblue;
+  }
+  .noTake {
+    background-color: #222;
+    color: #999;
+  }
+  .cr {
+    background-color: #f08080;
+    color: red;
+  }
+  h2 {
+    transition: p.7s;
+  }
+  </style>
+</head>
+<body>
+  <div class="topUi" onclick="scrMov()">
+    <div class="imBox">
+    <img class="pdImgA" src="https://i.ibb.co/MDWb470m/80255-101887-578.jpg" width="300px" height="200px">
+    <div class="saleMark">60%</div>
+    </div>
+    <div class="topTit">
+    <h2>모둠 라면 세트(일반, 김치맛, 우동, 짬뽕맛, 철판볶음면)×3박스</h2>
+    <br>
+    <div class="price"><s>29,000</s><strong>17,400</strong></div>
+    <hr>
+    <button class="bts pCh">구매</button>
+    <button class="bts noTake">관심 거두기</button>
+    <button class="bts cr">찜하기</button>
+    <hr>
+    </div>
+  </div>
+    <br>
+  <div class="disc">
+    <ul>
+      <li><h2>가격 조건 안내</h2>
+        <p>1. 울세트(A+B+C+D+E, 5개입) => 원가(17,400)</p>
+        <img src="https://i.ibb.co/gMQ0TVJg/Screenshot-20260601-085900-Sketchbook.jpg" width="300px">
+        <p>2. 4세트(A+B+C+D, 5-1개입) => 4개입가(14,200)</p>
+        <img src="https://i.ibb.co/k2t6Pn4v/Screenshot-20260601-093754-Sketchbook.jpg" width="200px">
+        <p>3. 3세트(A+B+C, 5-2개입) => 3개입가(10,650)</p>
+        <img src="https://i.ibb.co/mr6KncwS/Screenshot-20260601-093956-Sketchbook.jpg" width="170px">
+        <p>4. 2세트(A+B, 5-3개입) => 2개입가(7,100)</p>
+        <img src="https://i.ibb.co/nNdLHwLN/Screenshot-20260601-094148-Sketchbook.jpg" width="100px">
+        <p>5. 1개(A, 1개입 => 5/1가(3,550)</p>
+        <img src="https://i.ibb.co/DgGr18Hr/Screenshot-20260601-094334-Sketchbook.jpg" width="50px">
+      </li>
+      <li><h2>배송 과정</h2>
+        <h3>com쇼핑에서 제폼 구매!</h3>
+        <img src="https://i.ibb.co/CrXtSdj/Screenshot-20260601-094944-Sketchbook.jpg" width="90%">
+        <br>
+        <h3>즉각적 물류센터에 전달 <strong>"슈퍼 네트워킹 시스템!"</strong></h3>
+        <img src="https://i.ibb.co/mCRv3N19/Screenshot-20260601-095447-Sketchbook.jpg" width="90%">
+        <br>
+        <h3>금일(주문일부터) 하루~글피(3일후) 배송 완료 <strong>"킥 배송 시스템!"</strong></h3>
+        <img src="https://i.ibb.co/xSgBMWSQ/Screenshot-20260601-095937-Sketchbook.jpg" width="90%">
+      </li>
+  </ul>
+  </div>
+  <script>
+  window.addEventListener('scroll', () => {
+    const topUi = document.querySelector('.topUi')
+    
+    if (window.scrollY > 50) {
+      topUi.classList.add('is-scrolled');
+    } else{
+      topUi.classList.remove('is-scrolled');
+    };
+  });
+  
+  function scrMov() {
+    window.scrollTo(0, 0);
+  }
+  </script>
+</body>
+</html>
